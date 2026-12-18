@@ -1,12 +1,12 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "./App.css";
 
 function App() {
   const [employees, setEmployees] = useState([
     {
       id: 1,
-      name: "Sujit Karmakar",
-      employeeId: "EMP2422",
+      name: "Priyanshu Manna",
+      employeeId: "EMP2371",
       department: "HR",
       gender: "Male",
       phone: "8100074259",
